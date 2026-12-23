@@ -1,2 +1,2 @@
 # simulation-standalone-public
-discrete-event simulation/standalone
+discrete-event simulation model/standalone
